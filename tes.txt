@@ -1,3 +1,4 @@
 mulai
-daru
-awal
+dari
+perubahan
+isi file
